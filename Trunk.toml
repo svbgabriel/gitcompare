@@ -1,0 +1,3 @@
+# Porta 3000: mesma origem da versão anterior, preserva o localStorage em desenvolvimento.
+[serve]
+port = 3000
